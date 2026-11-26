@@ -55,7 +55,7 @@ Keep the package's `licenses`, `README-TR.txt`, `THIRD_PARTY.txt` and `SHA256SUM
 
 **On the same Wi-Fi or Ethernet network**, connect directly through the room list or the host's local IPv4 address.
 
-**On different networks**, use Radmin VPN to put everyone on the same virtual LAN before joining the game.
+**On different networks**, use VPN (like Radmin) to put everyone on the same virtual LAN before joining the game.
 
 <details>
 <summary><strong>Set up Radmin VPN for online play</strong></summary>
