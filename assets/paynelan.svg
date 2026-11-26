@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 204" width="1280" height="204" role="img" aria-labelledby="title description">
+  <title id="title">PayneLAN</title>
+  <desc id="description">Multiplayer for Max Payne. Windows, LAN and VPN.</desc>
+  <rect width="1280" height="204" fill="#101012"/>
+  <rect x="0" y="0" width="5" height="204" fill="#be2731"/>
+  <rect x="48" y="33" width="30" height="3" fill="#be2731"/>
+  <text x="48" y="128" fill="#f1f0ed" font-family="Arial Black, Arial, sans-serif" font-size="96" font-weight="900" letter-spacing="-5">PAYNE<tspan fill="#d53943">LAN</tspan></text>
+  <text x="50" y="171" fill="#b4b3ba" font-family="Arial, sans-serif" font-size="18" letter-spacing="4">MAX PAYNE / MULTIPLAYER</text>
+  <path d="M868 48V156" stroke="#333237" stroke-width="1"/>
+  <text x="910" y="76" fill="#eeeae6" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2">WINDOWS</text>
+  <text x="910" y="109" fill="#b4b3ba" font-family="Arial, sans-serif" font-size="17" letter-spacing="2">LAN / VPN</text>
+  <text x="910" y="146" fill="#eb5a63" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="2">PUBLIC TEST</text>
+  <path d="M1216 34H1232V50M1216 170H1232V154" fill="none" stroke="#555159" stroke-width="1"/>
+</svg>
